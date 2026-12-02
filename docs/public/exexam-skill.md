@@ -32,6 +32,8 @@
 
 | 含义  | Typst 写法      |
 | --- | ------------- |
+| 大于等于 | `gt.slant`          |
+| 小于等于 | `lt.slant`          |
 | 不等于 | `!=`          |
 | 约等于 | `approx`      |
 | 相似  | `~`           |
@@ -156,12 +158,12 @@
 ```typst
 // 集合与逻辑
 $A inter B = emptyset$              // A ∩ B = ∅
-$forall x > 0, x^2 >= 0$            // ∀x>0, x² ≥ 0
+$forall x > 0, x^2 gt.slant 0$            // ∀x>0, x² ≥ 0
 $x in bold(upright(R))$             // x ∈ ℝ
 $M subset.nequiv B$                  // M ⊊ B
 
 // 比较与关系
-$a <= b$                             // a ≤ b
+$a lt.slant b$                             // a ≤ b
 $a != b$                             // a ≠ b
 $a ~ b$                              // a ~ b
 $a approx b$                         // a ≈ b
