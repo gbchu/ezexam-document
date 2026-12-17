@@ -359,8 +359,16 @@ export default defineConfig({
               },
               { text: "indent", link: "/reference/question.md#indent" },
               {
+                text: "body-indent",
+                link: "/reference/question.md#body-indent",
+              },
+              {
                 text: "hanging-indent",
                 link: "/reference/question.md#hanging-indent",
+              },
+              {
+                text: "hang",
+                link: "/reference/question.md#hang",
               },
               {
                 text: "line-spacing",
@@ -573,7 +581,10 @@ export default defineConfig({
                   { text: "rows", link: "/reference/answer-table.md#rows" },
                   { text: "cell-x", link: "/reference/answer-table.md#cell-x" },
                   { text: "cell-y", link: "/reference/answer-table.md#cell-y" },
-                  { text: "answers", link: "/reference/answer-table.md#answers" },
+                  {
+                    text: "answers",
+                    link: "/reference/answer-table.md#answers",
+                  },
                 ],
               },
               {

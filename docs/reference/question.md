@@ -3,6 +3,7 @@
 该方法用于生成题目
 
 ### 示例
+
 ```typst
 #question[
   $(1 + 5i)i$ 的虚部为 #paren[]
@@ -12,6 +13,7 @@
 1. (1 + 5i)i 的虚部为(  )
  A. -1     B. 0     C. 1     D. 6
 ```
+
 ### 参数
 
 #### `first-line-indent`
@@ -20,10 +22,13 @@
 
 `默认值: 0em`
 
->该参数用于设置题目和题号间的间隔
+> 该参数用于设置题目和题号间的间隔
 
-::: tip
-该参数在 <Badge type="warning" text="0.2.8" /> 之前，名为 `body-indent` 。
+::: warning
+
+<!-- 该参数在 <Badge type="warning" text="0.2.8" /> 之前，名为 `body-indent` 。 -->
+
+该参数在 <Badge type="warning" text="0.4.0" /> 被废弃 。
 :::
 
 #### `indent`
@@ -32,7 +37,15 @@
 
 `默认值: 0em`
 
->该参数用于设置题目的缩进
+> 该参数用于设置题目的缩进
+
+#### `body-indent` <Badge type="warning" text="0.4.0" />
+
+`类型: length`
+
+`默认值: 1em`
+
+> 该参数用于设置题目内容的缩进
 
 #### `hanging-indent` <Badge type="warning" text="0.2.8" />
 
@@ -40,7 +53,19 @@
 
 `默认值: auto`
 
->该参数用于设置非首行缩进
+> 该参数用于设置非首行缩进
+
+::: warning
+该参数在 <Badge type="warning" text="0.4.0" /> 被废弃 。
+:::
+
+#### `hang` <Badge type="warning" text="0.4.0" />
+
+`类型: boolean`
+
+`默认值: false`
+
+> 该参数用于设置题干的缩进方式
 
 #### `line-spacing` <Badge type="warning" text="0.4.0" />
 
@@ -48,7 +73,7 @@
 
 `默认值: auto`
 
->该参数用于设置题目内容的行距
+> 该参数用于设置题目内容的行距
 
 ::: warning
 该参数在 <Badge type="warning" text="0.4.0" /> 之前名为 `line-height`
@@ -60,7 +85,7 @@
 
 `默认值: "1."`
 
->该参数用于设置题号的类型
+> 该参数用于设置题号的类型
 
 ::: tip
 若要修改题号类型，可参考官方文档 [numbering](https://typst.app/docs/reference/model/numbering/) 的参数设置。
@@ -84,7 +109,7 @@
 
 `默认值: black`
 
->该参数用于设置题号的颜色
+> 该参数用于设置题号的颜色
 
 #### `label-weight`
 
@@ -92,7 +117,7 @@
 
 `默认值: 100`
 
->该参数用于设置题号字体的粗细
+> 该参数用于设置题号字体的粗细
 
 #### `with-heading-label`
 
@@ -100,15 +125,15 @@
 
 `默认值: false`
 
->该参数用于设置题号是否带有小节的编号
+> 该参数用于设置题号是否带有小节的编号
 
-#### `sub-label`  <Badge type="warning" text="0.4.0" />
+#### `sub-label` <Badge type="warning" text="0.4.0" />
 
 `类型: array`
 
 `默认值: auto`
 
->该参数用于设置解答题子问题的编号方式
+> 该参数用于设置解答题子问题的编号方式
 
 ::: warning
 该参数的数组值必须为字符串！否则会报错。
@@ -120,7 +145,7 @@
 
 `默认值: none`
 
->该参数用于设置题目的分值
+> 该参数用于设置题目的分值
 
 示例
 
@@ -139,7 +164,7 @@
 
 `默认值: true`
 
->该参数用于设置题目的分值是否独占一行
+> 该参数用于设置题目的分值是否独占一行
 
 示例
 
@@ -161,7 +186,7 @@
 
 `默认值: "（"`
 
->该参数用于设置题目分值前缀
+> 该参数用于设置题目分值前缀
 
 示例
 
@@ -180,7 +205,7 @@
 
 `默认值: "分）"`
 
->该参数用于设置题目的分值后缀
+> 该参数用于设置题目的分值后缀
 
 示例
 
@@ -199,7 +224,7 @@
 
 `默认值: 0pt`
 
->该参数用于设置题目距离上方的外边距
+> 该参数用于设置题目距离上方的外边距
 
 #### `bottom`
 
@@ -207,7 +232,7 @@
 
 `默认值: 0pt`
 
->该参数用于设置题目距离下方的外边距
+> 该参数用于设置题目距离下方的外边距
 
 #### `ref-on` <Badge type="warning" text="0.3.0" />
 
@@ -215,7 +240,7 @@
 
 `默认值: false`
 
->该参数用于设置题目是否生成可被引用的 label ；若设为 `true` ，则题目将对应生成一个可被引用的 label，值为：`当前章节-小节-题号` ； 没有小节时，则小节不显示
+> 该参数用于设置题目是否生成可被引用的 label ；若设为 `true` ，则题目将对应生成一个可被引用的 label，值为：`当前章节-小节-题号` ； 没有小节时，则小节不显示
 
 示例
 
@@ -229,9 +254,11 @@
 ```
 
 ::: warning
-1. 若在同一个文档中排版多套试卷，且要使用引用标签，必须在对应试卷中调用  [chapter](/reference/chapter) 方法。或者手动更新 [chapter 的计数器](/reference/counter#counter-chapter)，否则引用时将报错!
+
+1. 若在同一个文档中排版多套试卷，且要使用引用标签，必须在对应试卷中调用 [chapter](/reference/chapter) 方法。或者手动更新 [chapter 的计数器](/reference/counter#counter-chapter)，否则引用时将报错!
 
 2. 不能在同一个小节重置多次题号。否则会报以下错误： `label xxx occurs multiple times in the document`。事实上，在同一个小节里，题号不应该被反复重置。
+
 ```typst
 #let question = question.with(ref-on:true)
 
@@ -273,6 +300,7 @@
 @1-1.2-1
 
 ```
+
 :::
 
 #### `show-ref-prefix` <Badge type="warning" text="0.3.1" />
@@ -281,7 +309,7 @@
 
 `默认值: true`
 
->该参数用于设置可被引用的 label 在编译后的显示是否带有章节-小节前缀
+> 该参数用于设置可被引用的 label 在编译后的显示是否带有章节-小节前缀
 
 示例
 
@@ -297,14 +325,13 @@
 // 输出： 1
 ```
 
-
 #### `supplement` <Badge type="warning" text="0.3.0" />
 
 `类型: str | content | function | none`
 
 `默认值: none`
 
->该参数用于设置被引用 label 的前缀
+> 该参数用于设置被引用 label 的前缀
 
 示例
 
@@ -318,12 +345,10 @@
 // 输出：1 - 2
 ```
 
-
-
 #### `body`
 
 `类型: content`
 
 `默认值: 无`
 
->该参数为位置参数，题目的内容
+> 该参数为位置参数，题目的内容
