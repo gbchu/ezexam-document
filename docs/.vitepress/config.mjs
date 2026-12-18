@@ -153,6 +153,10 @@ export default defineConfig({
                 link: "/reference/setup.md#enum-indent",
               },
               {
+                text: "enum-body-indent",
+                link: "/reference/setup.md#enum-body-indent",
+              },
+              {
                 text: "list-marker",
                 link: "/reference/setup.md#list-marker",
               },
@@ -163,6 +167,10 @@ export default defineConfig({
               {
                 text: "list-indent",
                 link: "/reference/setup.md#list-indent",
+              },
+              {
+                text: "list-body-indent",
+                link: "/reference/setup.md#list-body-indent",
               },
               {
                 text: "ref-color",
