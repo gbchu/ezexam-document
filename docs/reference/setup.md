@@ -204,8 +204,8 @@
 
 ```typst
  (
-    "Times New Roman", // 西文字体
-    "TeX Gyre Termes", // 西文字体（无 Times New Roman 时的 fallback）
+    (name: "Times New Roman", covers: "latin-in-cjk"), // 西文字体
+    (name: "TeX Gyre Termes", covers: "latin-in-cjk"), // 西文字体（无 Times New Roman 时的 fallback）
     "Noto Serif CJK SC" // 中文字体
  )
 ```
