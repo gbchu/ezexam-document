@@ -31,7 +31,7 @@
 
 `默认值: a4`
 
-`可选值: a3 ｜ a3-3cols ｜ a3-binding ｜ a3-3cols-binding ｜ a4-2cols ｜ a4-2cols-binding ｜ a4-landscape ｜ a4-landscape-binding ｜ a4-landscape-2cols ｜ a4-landscape-2cols-binding`
+`可选值: a3 ｜ a3-3cols ｜ a3-binding ｜ a3-3cols-binding ｜ a4-2cols ｜ a4-2cols-binding ｜ a4-landscape ｜ a4-landscape-binding ｜ a4-landscape-2cols ｜ a4-landscape-2cols-binding ｜ a4x3 ｜ a4x4 ｜ a4x3-binding ｜ a4x4-binding`
 
 > 该参数用于设置模板的页面类型、边距、是否翻转、分栏
 
@@ -52,25 +52,38 @@
     )
 
     // 0.4.0 新增
-    a3-3cols: 3列
-    a3-binding: 装订（左右 margin 不同）
-    a3-3cols-binding: 3列, 装订（左右 margin 不同）
+    a3-3cols: 3 列
+    a3-binding: 装订（左右 margin 随着奇偶页改变）
+    a3-3cols-binding: 3 列, 装订（左右 margin 随着奇偶页改变）
     a4-2cols: 2列
-    a4-2cols-binding: 2列, 装订（左右 margin 不同）
+    a4-2cols-binding: 2 列, 装订（左右 margin 随着奇偶页改变）
     a4-landscape: a4横排
-    a4-landscape-binding: a4横排, 装订（左右 margin 不同）
-    a4-landscape-2cols: a4横排2列
-    a4-landscape-2cols-binding: a4横排2列装, 装订（左右 margin 不同）
+    a4-landscape-binding: a4 横排, 装订（左右 margin 随着奇偶页改变）
+    a4-landscape-2cols: a4 横排 2 列
+    a4-landscape-2cols-binding: a4 横排 2 列装, 装订（左右 margin 随着奇偶页改变）
+    a4x3: 3 张 a4 并排
+    a4x4: 4 张 a4 并排
+    a4x3-binding: 3 张 a4 并排, 装订（左右 margin 随着奇偶页改变）
+    a4x4-binding: 4 张 a4 并排, 装订（左右 margin 随着奇偶页改变）
 
 ```
 
 ::: tip
-`a3*` 和 `a4*` 是内部预设的几种页面格式，若不满足自己要求，需要使用字典覆盖默认值进行自定义；可参考官方 [`page`](https://typst.app/docs/reference/layout/page/#parameters) 参数进行设置。
+`a3*` 和 `a4*` 是预设的几种页面格式，若不满足自己需求，可使用字典覆盖默认值进行自定义；
+
+如：`a4x5 = (
+  width: 297mm,
+  height: 1050mm,
+  margin: 1in,
+  columns: 5,
+  flipped: true
+)`
+
+更多设置可参考官方 [`page`](https://typst.app/docs/reference/layout/page/#parameters) 参数进行设置。
 :::
 
 ::: warning
-
-1. 本模板仅在 `a3` 和 `a4` 尺寸下测试过；修改该参数可能会导致页面布局混乱。
+1. 本模板仅在上述预设页面尺寸下测试过；修改该参数可能会导致页面布局混乱。
 2. 若使用 `a4-landscape*` 配置页面时，出现弥封线错乱，将字体大小设置为默认字体大小的 1/1.414 即可解决！
    :::
 
