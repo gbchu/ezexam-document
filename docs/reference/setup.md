@@ -51,13 +51,20 @@
       flipped: false,
     )
 
+    #let b5 = (
+      paper: "jis-b5",
+      margin: 1in,
+      columns: 1,
+      flipped: false,
+    )
+
     // 0.4.0 新增
-    a3-3cols: 3 列
-    a3-binding: 装订（左右 margin 随着奇偶页改变）
-    a3-3cols-binding: 3 列, 装订（左右 margin 随着奇偶页改变）
-    a4-2cols: 2列
-    a4-2cols-binding: 2 列, 装订（左右 margin 随着奇偶页改变）
-    a4-landscape: a4横排
+    a3-3cols: a3 3 列
+    a3-binding: a3 装订（左右 margin 随着奇偶页改变）
+    a3-3cols-binding: a3 3 列, 装订（左右 margin 随着奇偶页改变）
+    a4-2cols: a4 2列
+    a4-2cols-binding: a4 2 列, 装订（左右 margin 随着奇偶页改变）
+    a4-landscape: a4 横排
     a4-landscape-binding: a4 横排, 装订（左右 margin 随着奇偶页改变）
     a4-landscape-2cols: a4 横排 2 列
     a4-landscape-2cols-binding: a4 横排 2 列装, 装订（左右 margin 随着奇偶页改变）
@@ -65,6 +72,14 @@
     a4x4: 4 张 a4 并排
     a4x3-binding: 3 张 a4 并排, 装订（左右 margin 随着奇偶页改变）
     a4x4-binding: 4 张 a4 并排, 装订（左右 margin 随着奇偶页改变）
+    b5: b5
+    b5-binding: b5 装订（左右 margin 随着奇偶页改变）
+    b5-2cols: b5 2 列
+    b5-2cols-binding: b5 2 列
+    b5-landscape: b5 横排
+    b5-landscape-binding: b5 横排, 装订（左右 margin 随着奇偶页改变）
+    b5-landscape-2cols: b5 横排 2 列
+    b5-landscape-2cols-binding: b5 横排 2 列装, 装订（左右 margin 随着奇偶页改变）
 
 ```
 
