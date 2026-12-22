@@ -482,6 +482,21 @@ export default defineConfig({
             items: [{ text: "body", link: "/reference/emph-dot.md#body" }],
           },
           {
+            text: "波浪号",
+            link: "/reference/wave-under.md",
+            collapsed: true,
+            items: [
+              { text: "color", link: "/reference/wave-under.md#color" },
+              { text: "thickness", link: "/reference/wave-under.md#thickness" },
+              { text: "amplitude", link: "/reference/wave-under.md#amplitude" },
+              {
+                text: "wave-width",
+                link: "/reference/wave-under.md#wave-width",
+              },
+              { text: "body", link: "/reference/wave-under.md#body" },
+            ],
+          },
+          {
             text: "图文混排",
             link: "/reference/text-figure.md",
             collapsed: true,

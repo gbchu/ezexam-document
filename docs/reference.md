@@ -16,6 +16,7 @@
   - [`paren`](/reference/paren) 选择、判断的小括号
   - [`fillin`](/reference/fillin) 填空的线
   - [`emph-dot`](/reference/emph-dot) 着重号
+  - [`wave-under`](/reference/wave-under) 波浪号
   - [`text-figure`](/reference/text-figure) 图文混排
   - [`answer-solution`](/reference/answer-solution) 答案及解析
   - [`draft`](/reference/draft) 草稿纸
