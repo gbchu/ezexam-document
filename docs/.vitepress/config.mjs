@@ -677,7 +677,7 @@ export default defineConfig({
             link: "/reference/symbols.md",
           },
           {
-            text: "化学相关",
+            text: "化学",
             link: "/reference/chemistry/ezchem.md",
             collapsed: true,
             items: [
@@ -688,6 +688,61 @@ export default defineConfig({
               {
                 text: "离子、原子结构式",
                 link: "/reference/chemistry/ezchem/ai-struct.md",
+              },
+            ],
+          },
+          {
+            text: "语文",
+            link: "/reference/chinese/index.md",
+            collapsed: true,
+            items: [
+              {
+                text: "作文方格",
+                link: "/reference/chinese/gaozhi.md",
+              },
+              {
+                text: "cell-width",
+                link: "/reference/chinese/gaozhi.md#cell-width",
+              },
+              {
+                text: "cell-height",
+                link: "/reference/chinese/gaozhi.md#cell-height",
+              },
+              {
+                text: "words",
+                link: "/reference/chinese/gaozhi.md#words",
+              },
+              {
+                text: "cols",
+                link: "/reference/chinese/gaozhi.md#cols",
+              },
+              {
+                text: "row-gap",
+                link: "/reference/chinese/gaozhi.md#row-gap",
+              },
+              {
+                text: "mark-at",
+                link: "/reference/chinese/gaozhi.md#mark-at",
+              },
+              {
+                text: "mark-size",
+                link: "/reference/chinese/gaozhi.md#mark-size",
+              },
+              {
+                text: "mark-color",
+                link: "/reference/chinese/gaozhi.md#mark-color",
+              },
+              {
+                text: "mark-width",
+                link: "/reference/chinese/gaozhi.md#mark-width",
+              },
+              {
+                text: "stroke",
+                link: "/reference/chinese/gaozhi.md#stroke",
+              },
+              {
+                text: "body",
+                link: "/reference/chinese/gaozhi.md#body",
               },
             ],
           },
