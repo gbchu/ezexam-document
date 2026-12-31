@@ -98,6 +98,7 @@
 :::
 
 ::: warning
+
 1. 本模板仅在上述预设页面尺寸下测试过；修改该参数可能会导致页面布局混乱。
 2. 若使用 `a4-landscape*` 配置页面时，出现弥封线错乱，将字体大小设置为默认字体大小的 1/1.414 即可解决！
    :::
@@ -294,11 +295,15 @@
 
 #### `heading-numbering` <Badge type="warning" text="0.1.3" />
 
-`类型: str`
+`类型: none | str | function`
 
 `默认值: auto`
 
 > 该参数用于设置节标题前的编号方式
+
+::: tip
+在 <Badge type="warning" text="0.4.0" /> 版本及以后，`EXAM` 模式下，当传入的值是以逗号分隔的字符串时，可为每级标题定制不同的编号方式！如："一、,（一）"
+:::
 
 #### `heading-body-indent` <Badge type="warning" text="0.4.0" />
 
